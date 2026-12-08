@@ -34,8 +34,9 @@ ORG = {
         {"@type": "Place", "name": "Exterprise offshore delivery center, Coimbatore", "address": {"@type": "PostalAddress", "addressLocality": "Coimbatore", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}},
         {"@type": "Place", "name": "Exterprise nearshore delivery center, San Pedro Sula", "address": {"@type": "PostalAddress", "addressLocality": "San Pedro Sula", "addressCountry": "HN"}},
     ],
-    "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "contact@exterprise.us", "url": SITE + "/contact.html"},
-    "sameAs": ["https://www.linkedin.com/company/exterprise-inc/"],
+    "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": "contact@exterprise.us", "url": SITE + "/contact"},
+    "sameAs": ["https://www.linkedin.com/company/exterprisellc/",
+               "https://www.servicenow.com/partners/partner-finder/exterprise-llc.html"],
     "brand": [
         {"@type": "Brand", "name": "ServOps", "url": "https://servops.com/", "description": "Service operations excellence on ServiceNow."},
         {"@type": "Brand", "name": "UtterNow", "url": "https://dev.utternow.ai/", "description": "Voice for ServiceNow: create tickets, look up answers and start processes by voice."},
@@ -50,7 +51,11 @@ NOT_SERVICES = {"index.html", "about.html", "contact.html"}
 
 
 def url_of(page):
-    return SITE + "/" if page == "index.html" else f"{SITE}/{page}"
+    """Public address of a page. Cloudflare serves about.html at /about and 301-redirects /about.html there,
+    so canonical, sitemap, Open Graph and structured-data URLs use the address without .html."""
+    if page in ("index.html", ""):
+        return SITE + "/"
+    return f"{SITE}/{page[:-5] if page.endswith('.html') else page}"
 
 
 def meta(head, name):

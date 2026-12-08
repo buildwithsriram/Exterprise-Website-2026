@@ -33,6 +33,51 @@ FAQ = {
          "Email contact@exterprise.us or send a message from the Contact page. A consultant or ServiceNow architect will review your goals and suggest "
          "the right next step, whether that is an assessment, an implementation plan or a dedicated team."),
     ],
+    "about.html": [
+        ("Who founded Exterprise and when?",
+         "Exterprise was founded in 2015 in Dallas, Texas, by Prabhu (PK) Karunakaran, who is its Founder and Chief Executive Officer. The goal was to help "
+         "US-based organizations run more efficiently and cost-effectively by extending their operations to teams in India and Central America."),
+        ("Where is Exterprise headquartered?",
+         "Exterprise is headquartered in Dallas, Texas. Its main offshore delivery center is in Chennai, India, with another offshore center in Coimbatore, "
+         "India, and a near-shore delivery center in San Pedro Sula, Honduras."),
+        ("How big is Exterprise?",
+         "Exterprise has grown from a small team in Chennai to more than 500 professionals across the US, India and Central America, working on three "
+         "continents so services can run 24x7."),
+        ("What certifications and compliance does Exterprise hold?",
+         "Exterprise is SOC 2 Type II (SSAE 18) and ISO 27001 certified and HIPAA compliant, verified every year by an independent Certified Public "
+         "Accountant. It is also a ServiceNow Premier Partner and a licensed ServiceNow reseller."),
+        ("Which industries does Exterprise serve?",
+         "Exterprise serves financial services, government, insurance, oil and gas, retail, real estate and nonprofits."),
+        ("How does Exterprise price its work?",
+         "Exterprise offers flexible pricing, including FTE-based, hourly, fixed project fee and per-unit transactional pricing, so budgets are transparent."),
+    ],
+    "customer-service-management.html": [
+        ("What does Exterprise do with ServiceNow Customer Service Management?",
+         "Exterprise implements ServiceNow Customer Service Management (CSM): it configures Case Management, connects customer data to front, middle and "
+         "back-office processes, and sets up Predictive Intelligence, Advanced Work Assignment and AI Agents so each case reaches the right agent."),
+        ("How long does a ServiceNow CSM implementation take with Exterprise?",
+         "Exterprise's CSM implementation accelerator can get you live in 4 to 6 weeks, following industry standards for customer experience design on "
+         "ServiceNow so the setup can grow with you."),
+        ("Which channels can ServiceNow CSM handle?",
+         "Advanced Work Assignment routes email, chat, phone and portal interactions into one queue, sending each to the agent best placed to handle it "
+         "based on skills, availability and capacity, with IntegrationHub connecting CRM, CCaaS and ERP systems."),
+        ("Does ServiceNow CSM support B2B customer self-service?",
+         "Yes. The CSM Portal lets B2B customers manage their own cases, view entitlements and use knowledge directly, with account hierarchy and "
+         "contract visibility built in."),
+    ],
+    "hr-service-delivery.html": [
+        ("Is Exterprise certified for ServiceNow HR Service Delivery?",
+         "Yes. Exterprise has configured and implemented ServiceNow HR Service Delivery (HRSD) for many clients and holds Now Assist for HR Service "
+         "Delivery (Pro Plus Suite) certification."),
+        ("What does Now Assist do in ServiceNow HRSD?",
+         "In ServiceNow HRSD, Now Assist summarizes HR cases, drafts resolution notes and surfaces knowledge articles, while HR Virtual Agent lets "
+         "employees handle routine HR requests themselves at any hour."),
+        ("Can ServiceNow HRSD connect to Workday or ADP?",
+         "Yes. Exterprise regularly connects ServiceNow HR Service Delivery with outside HR systems such as Workday and ADP."),
+        ("How does ServiceNow HRSD handle onboarding?",
+         "Lifecycle Events, Journey Designer and Journey Accelerator turn onboarding, parental leave, relocation and promotions into guided multi-step "
+         "journeys, assigning tasks to HR, managers, IT and payroll automatically."),
+    ],
     "servicenow.html": [
         ("What ServiceNow services does Exterprise offer?",
          "Exterprise covers ServiceNow from start to finish: advisory, implementation, integration, migration, upgrades and ongoing support. That includes "
