@@ -1,18 +1,21 @@
 # Exterprise: full site text
 
-Source: https://www.exterprise.us/ (generated 2026-11-05). Cite the page URL when quoting.
+Source: https://www.exterprise.us/ (generated 2026-12-08). Cite the page URL when quoting.
 
 ---
 
 URL: https://www.exterprise.us/
 Title: ServiceNow Implementation Partner & BPO Services | Exterprise
-Summary: Exterprise is a ServiceNow Premier Partner for consulting and implementation and a smartsourcing (BPO) provider, with 500+ professionals in Dallas, India and Honduras.
+Summary: Exterprise is a Dallas, Texas ServiceNow Premier Partner for consulting and implementation and a smartsourcing (BPO) provider with 500+ professionals.
 
 Exterprise
 # Modernize How You Work
 We pair AI with people who know operations inside out, so the work gets done right and stays secure and compliant.
 What We Do
 ## Enabling Customer Trust
+ISO 27001 · Intertek UKAS
+SSAE 18 SOC 2 Type II
+HIPAA Compliant
 ## What We Do
 Every business has its own challenges. Find the service that fits yours, and see how we can help.
 ### ServiceNow
@@ -171,9 +174,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/about.html
+URL: https://www.exterprise.us/about
 Title: About Exterprise | ServiceNow Partner & BPO, Dallas TX
-Summary: Founded in 2015 in Dallas, Texas, Exterprise is a ServiceNow Premier Partner and global smartsourcing provider with 500+ professionals across the US, India and Honduras.
+Summary: Founded in 2015 in Dallas, Texas, Exterprise is a ServiceNow Premier Partner and smartsourcing provider with 500+ professionals in the US, India and Honduras.
 
 The Company
 # About Us
@@ -268,13 +271,26 @@ Create Opportunities Together!
 ## Built Around Your Success Factors
 We start by understanding your critical success factors, then build the delivery strategy around them.
 Contact Us TodayTalk to Us
+## Frequently Asked Questions
+### Who founded Exterprise and when?
+Exterprise was founded in 2015 in Dallas, Texas, by Prabhu (PK) Karunakaran, who is its Founder and Chief Executive Officer. The goal was to help US-based organizations run more efficiently and cost-effectively by extending their operations to teams in India and Central America.
+### Where is Exterprise headquartered?
+Exterprise is headquartered in Dallas, Texas. Its main offshore delivery center is in Chennai, India, with another offshore center in Coimbatore, India, and a near-shore delivery center in San Pedro Sula, Honduras.
+### How big is Exterprise?
+Exterprise has grown from a small team in Chennai to more than 500 professionals across the US, India and Central America, working on three continents so services can run 24x7.
+### What certifications and compliance does Exterprise hold?
+Exterprise is SOC 2 Type II (SSAE 18) and ISO 27001 certified and HIPAA compliant, verified every year by an independent Certified Public Accountant. It is also a ServiceNow Premier Partner and a licensed ServiceNow reseller.
+### Which industries does Exterprise serve?
+Exterprise serves financial services, government, insurance, oil and gas, retail, real estate and nonprofits.
+### How does Exterprise price its work?
+Exterprise offers flexible pricing, including FTE-based, hourly, fixed project fee and per-unit transactional pricing, so budgets are transparent.
 ## Let's Talk!
 Don’t wait until tomorrow. Talk to one of our consultants today to start extending your enterprise.
 Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/contact.html
+URL: https://www.exterprise.us/contact
 Title: Contact Exterprise | ServiceNow & Outsourcing Experts
 Summary: Talk to an Exterprise consultant or ServiceNow architect about implementation, AI Agents, outsourcing or support. Email contact@exterprise.us.
 
@@ -288,7 +304,7 @@ Emailcontact@exterprise.usLinkedInExterpriseOfficesDallas, TX, United States · 
 
 ---
 
-URL: https://www.exterprise.us/servicenow.html
+URL: https://www.exterprise.us/servicenow
 Title: ServiceNow Implementation & Consulting Partner | Exterprise
 Summary: ServiceNow Premier Partner for Consulting & Implementation: ITSM, ITOM, CSM, HRSD, FSM, SPM, GRC, CMDB, AI Agents and Now Assist, from advisory to 24x7 support.
 
@@ -364,7 +380,7 @@ Talk to Uscontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/smartsourcing.html
+URL: https://www.exterprise.us/smartsourcing
 Title: Business Process Outsourcing (BPO) Services | Exterprise
 Summary: Smartsourcing from Exterprise: contact center, records processing, county records and data capture outsourcing, 24x7 from the US, India and Honduras.
 
@@ -398,7 +414,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/ai-agents-now-assist.html
+URL: https://www.exterprise.us/ai-agents-now-assist
 Title: ServiceNow AI Agents & Now Assist Implementation | Exterprise
 Summary: Deploy ServiceNow AI Agents and Now Assist with a certified Premier Partner: Now Assist certified for ITSM, HRSD and Creator, with guardrails and governance.
 
@@ -438,7 +454,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/ai-control-tower.html
+URL: https://www.exterprise.us/ai-control-tower
 Title: ServiceNow AI Control Tower Implementation | Exterprise
 Summary: Govern every AI agent, Now Assist skill and third-party model from one place. Exterprise sets up ServiceNow AI Control Tower, from intake to monitoring.
 
@@ -482,9 +498,9 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/ai-image-analytics.html
+URL: https://www.exterprise.us/ai-image-analytics
 Title: AI Image Analytics & Computer Vision | Exterprise
-Summary: AI image analytics for construction and engineering sites: drone-captured aerial imagery on an AI platform that shows progress, discrepancies and completion in one view.
+Summary: AI image analytics for construction and engineering sites: drone imagery on an AI platform that shows progress, discrepancies and completion in one view.
 
 # AI Image Analytics
 Capture, analyze, improve: business insight from aerial imagery on an AI-enabled platform.
@@ -521,7 +537,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/application-development.html
+URL: https://www.exterprise.us/application-development
 Title: Custom Application Development Services | Exterprise
 Summary: Custom application development across the full stack, from front end to deployment, with platform customization and integration on future-proof technology.
 
@@ -546,7 +562,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/cmdb-data-foundations.html
+URL: https://www.exterprise.us/cmdb-data-foundations
 Title: ServiceNow CMDB & CSDM Implementation | Exterprise
 Summary: Build and clean up your ServiceNow CMDB with Discovery, Service Graph Connectors and the CSDM data model, so AI Agents and workflows run on accurate data.
 
@@ -587,7 +603,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/contact-center.html
+URL: https://www.exterprise.us/contact-center
 Title: 24x7 Contact Center Outsourcing (L1 & L2) | Exterprise
 Summary: Outsourced Level 1 and Level 2 contact center support, staffed 24x7 from onshore, offshore and near-shore teams, with 99.99% SLA adherence.
 
@@ -629,7 +645,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/county-government-services.html
+URL: https://www.exterprise.us/county-government-services
 Title: County Records Digitization & Conversion | Exterprise
 Summary: Official property and vital records conversion for county governments: scanning, indexing, filing and book preservation with 99.995% data accuracy.
 
@@ -668,9 +684,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/custom-ai-solutions.html
+URL: https://www.exterprise.us/custom-ai-solutions
 Title: Custom AI & Machine Learning Solutions | Exterprise
-Summary: Custom AI solutions designed around your business: ServiceNow AI Agents, drone image analytics and machine learning on your own data, built, deployed and supported.
+Summary: Custom AI solutions built around your business: ServiceNow AI Agents, drone image analytics and machine learning on your own data, deployed and supported.
 
 Technology & AI
 # Custom AI Solutions
@@ -694,7 +710,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/customer-service-management.html
+URL: https://www.exterprise.us/customer-service-management
 Title: ServiceNow CSM Implementation Partner | Exterprise
 Summary: ServiceNow Customer Service Management implementation: Predictive Intelligence and Advanced Work Assignment route every case to the right agent, fast.
 
@@ -736,14 +752,23 @@ CASE MANAGEMENT
 ### Self-Service That Shows the Full Picture
 - B2B customers manage their own cases, view entitlements, and access knowledge directly
 - With account hierarchy and contract visibility built in, not bolted on
-- ←ServiceNow Otto ServiceNow →Field Service Management
+## Frequently Asked Questions
+### What does Exterprise do with ServiceNow Customer Service Management?
+Exterprise implements ServiceNow Customer Service Management (CSM): it configures Case Management, connects customer data to front, middle and back-office processes, and sets up Predictive Intelligence, Advanced Work Assignment and AI Agents so each case reaches the right agent.
+### How long does a ServiceNow CSM implementation take with Exterprise?
+Exterprise's CSM implementation accelerator can get you live in 4 to 6 weeks, following industry standards for customer experience design on ServiceNow so the setup can grow with you.
+### Which channels can ServiceNow CSM handle?
+Advanced Work Assignment routes email, chat, phone and portal interactions into one queue, sending each to the agent best placed to handle it based on skills, availability and capacity, with IntegrationHub connecting CRM, CCaaS and ERP systems.
+### Does ServiceNow CSM support B2B customer self-service?
+Yes. The CSM Portal lets B2B customers manage their own cases, view entitlements and use knowledge directly, with account hierarchy and contract visibility built in.
+←ServiceNow Otto ServiceNow →Field Service Management
 ## Let's Talk!
 Don't wait until tomorrow. Talk to one of our consultants today about Customer Service Management.
 Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/data-capture-services.html
+URL: https://www.exterprise.us/data-capture-services
 Title: Data Capture & Data Entry Services (OCR) | Exterprise
 Summary: OCR-based data capture with centralized capture, cleanup and indexing, plus scanning, verification and updating of physical records.
 
@@ -773,9 +798,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/deployment-maintenance.html
+URL: https://www.exterprise.us/deployment-maintenance
 Title: Application Deployment & Maintenance | Exterprise
-Summary: Application deployment, support and maintenance with 24x7 coverage, 99.99% SLA adherence and three pricing models, from a team with 5+ years managing complex IT applications.
+Summary: Application deployment, support and maintenance with 24x7 coverage, 99.99% SLA adherence and three pricing models, from a team with 5+ years of experience.
 
 # Deployment & Maintenance
 Solutions that are simple to maintain, easy to sustain and ready to evolve.
@@ -797,7 +822,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/design-services.html
+URL: https://www.exterprise.us/design-services
 Title: UX/UI Design Services | Exterprise
 Summary: From user research and personas to information architecture, prototypes, visual design and front-end development for digital products.
 
@@ -827,7 +852,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/digital-branding-marketing.html
+URL: https://www.exterprise.us/digital-branding-marketing
 Title: Digital Branding & Marketing Services | Exterprise
 Summary: Websites, apps, marketing and visual storytelling that bring your brand to life, from one team working to one plan.
 
@@ -855,7 +880,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/digital-enablement.html
+URL: https://www.exterprise.us/digital-enablement
 Title: Mobile App, PWA & E-commerce Development | Exterprise
 Summary: Digital enablement: mobile apps, progressive web apps, e-commerce and CMS/LMS solutions that bring enterprise systems to every device.
 
@@ -882,7 +907,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/digital-marketing.html
+URL: https://www.exterprise.us/digital-marketing
 Title: Digital Marketing Services | Exterprise
 Summary: Measurable digital marketing: campaigns across every channel with mobile reach, real-time flexibility, direct communication and influencer engagement.
 
@@ -912,9 +937,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/enterprise-solutions.html
+URL: https://www.exterprise.us/enterprise-solutions
 Title: Enterprise Solutions: AI, Apps & Solution Design | Exterprise
-Summary: Custom or off-the-shelf enterprise solutions: AI image analytics, application development and solution design, from implementation and migration to upgrades and support.
+Summary: Custom or off-the-shelf enterprise solutions: AI image analytics, application development and solution design, from implementation to upgrades and support.
 
 Enterprise
 # Enterprise Solutions
@@ -936,7 +961,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/field-service-management.html
+URL: https://www.exterprise.us/field-service-management
 Title: ServiceNow FSM Implementation Partner | Exterprise
 Summary: ServiceNow Field Service Management implementation: Schedule Optimization, AI Agents and the FSM mobile copilot so technicians fix it on the first visit.
 
@@ -981,7 +1006,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/governance-risk-compliance.html
+URL: https://www.exterprise.us/governance-risk-compliance
 Title: ServiceNow GRC / IRM Implementation | Exterprise
 Summary: ServiceNow GRC and IRM implementation: policy, risk and audit workflows connected to the systems where work happens, so compliance is never a spreadsheet.
 
@@ -1024,7 +1049,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/hr-service-delivery.html
+URL: https://www.exterprise.us/hr-service-delivery
 Title: ServiceNow HRSD Implementation Partner | Exterprise
 Summary: ServiceNow HR Service Delivery implementation with Employee Center, HR Virtual Agent and Now Assist for HRSD, by a certified ServiceNow Premier Partner.
 
@@ -1063,14 +1088,23 @@ CASE & KNOWLEDGE MANAGEMENT
 - Desk moves, equipment requests, and room bookings flow through the same Employee Center portal as HR requests
 - So employees have one place to ask for anything
 - Not a different system for every department
-- ←IT Operations Management ServiceNow →Strategic Portfolio Management
+## Frequently Asked Questions
+### Is Exterprise certified for ServiceNow HR Service Delivery?
+Yes. Exterprise has configured and implemented ServiceNow HR Service Delivery (HRSD) for many clients and holds Now Assist for HR Service Delivery (Pro Plus Suite) certification.
+### What does Now Assist do in ServiceNow HRSD?
+In ServiceNow HRSD, Now Assist summarizes HR cases, drafts resolution notes and surfaces knowledge articles, while HR Virtual Agent lets employees handle routine HR requests themselves at any hour.
+### Can ServiceNow HRSD connect to Workday or ADP?
+Yes. Exterprise regularly connects ServiceNow HR Service Delivery with outside HR systems such as Workday and ADP.
+### How does ServiceNow HRSD handle onboarding?
+Lifecycle Events, Journey Designer and Journey Accelerator turn onboarding, parental leave, relocation and promotions into guided multi-step journeys, assigning tasks to HR, managers, IT and payroll automatically.
+←IT Operations Management ServiceNow →Strategic Portfolio Management
 ## Let's Talk!
 Don't wait until tomorrow. Talk to one of our consultants today about HR Service Delivery.
 Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/it-operations-management.html
+URL: https://www.exterprise.us/it-operations-management
 Title: ServiceNow ITOM & AIOps Implementation | Exterprise
 Summary: ServiceNow ITOM implementation: Discovery, Service Mapping, Event Management and Predictive AIOps that catch problems before they become outages.
 
@@ -1105,7 +1139,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/it-service-management.html
+URL: https://www.exterprise.us/it-service-management
 Title: ServiceNow ITSM Implementation Partner | Exterprise
 Summary: ServiceNow ITSM implementation with Now Assist for ITSM and Predictive Intelligence, by a certified Premier Partner. Advisory, deployment, staffing and L1-L4 support.
 
@@ -1147,7 +1181,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/now-platform.html
+URL: https://www.exterprise.us/now-platform
 Title: ServiceNow App Engine & Now Platform Development | Exterprise
 Summary: Custom ServiceNow applications with App Engine, Flow Designer, IntegrationHub and Build Agent, deployed inside the Now Platform with AI governance.
 
@@ -1176,7 +1210,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/records-processing.html
+URL: https://www.exterprise.us/records-processing
 Title: Records Digitization & Indexing Services | Exterprise
 Summary: Records digitization, data entry, indexing, search and retrieval with 99.995% county and data capture accuracy and double-key entry validation.
 
@@ -1205,9 +1239,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/servicenow-nonprofits.html
+URL: https://www.exterprise.us/servicenow-nonprofits
 Title: ServiceNow for Nonprofits: Quick-Start Programs | Exterprise
-Summary: Six ServiceNow quick-start programs for nonprofits (ITSM, CSM, FSM, ITOM, HRSD and Now Platform), live in six to seven weeks with flexible payment terms and support after go-live.
+Summary: ServiceNow quick-start programs for nonprofits (ITSM, CSM, FSM, ITOM, HRSD, Now Platform): live in six to seven weeks, with flexible payment terms.
 
 # ServiceNow for Nonprofits
 Enabling nonprofits to embrace digital transformation using ServiceNow.
@@ -1259,9 +1293,9 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/servicenow-otto.html
+URL: https://www.exterprise.us/servicenow-otto
 Title: ServiceNow Otto & Moveworks Implementation | Exterprise
-Summary: One conversational front door for employees and customers. As a Moveworks implementation partner, Exterprise brings Now Assist, Moveworks and AI Experience together in Otto.
+Summary: As a Moveworks implementation partner, Exterprise brings Now Assist, Moveworks and AI Experience together in ServiceNow Otto: one conversational front door.
 
 # ServiceNow Otto
 Now Assist, Moveworks and AI Experience in one assistant that gets the request done instead of only answering it.
@@ -1307,7 +1341,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/solution-design.html
+URL: https://www.exterprise.us/solution-design
 Title: Solution Design & Requirements Management | Exterprise
 Summary: Strategy before software: requirement management, solution design and architecture, and execution methodology for your next technology project.
 
@@ -1330,7 +1364,7 @@ Send a Messagecontact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/strategic-portfolio-management.html
+URL: https://www.exterprise.us/strategic-portfolio-management
 Title: ServiceNow SPM Implementation Partner | Exterprise
 Summary: ServiceNow Strategic Portfolio Management implementation: Portfolio Planning, Demand Management and Financial Planning with a live view of every investment.
 
@@ -1362,7 +1396,7 @@ Send a Message contact@exterprise.us
 
 ---
 
-URL: https://www.exterprise.us/technical.html
+URL: https://www.exterprise.us/technical
 Title: Custom Software & Technical Services | Exterprise
 Summary: Bespoke technical solutions for government, oil and gas, retail and real estate: solution design, application development, deployment and maintenance.
 
